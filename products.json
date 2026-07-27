@@ -1,0 +1,62 @@
+[
+  {
+    "sku": "CJ_AI_INSP_2026",
+    "title": "AI Site Inspector Pro",
+    "category": "hardware",
+    "price": 1299,
+    "whop_link": "https://whop.com/checkout/ai-site-inspector-pro/",
+    "image_url": "https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=600&q=80",
+    "description": "A rugged 5G camera + collar microphone node that transcribes site conversations, logs developer tickets, and updates construction CRM dashboards autonomously.",
+    "features": [
+      "Offline voice transcription",
+      "Direct Vapi.ai API integration",
+      "IP67 Dust & Water resistance",
+      "12-hour active battery pack"
+    ]
+  },
+  {
+    "sku": "CJ_SOIL_BOT_99",
+    "title": "Mercer Agrobot Soil Scanner",
+    "category": "hardware",
+    "price": 850,
+    "whop_link": "https://whop.com/checkout/mercer-soil-scanner/",
+    "image_url": "https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=600&q=80",
+    "description": "Multi-depth IoT soil sensor probe with local Swahili/Yoruba text-to-speech audio feedback and predictive weather irrigation scheduling.",
+    "features": [
+      "Continuous solar charging",
+      "Direct drip valve pairing",
+      "Dialect audio output",
+      "Full NPK chemical sensor matrix"
+    ]
+  },
+  {
+    "sku": "CJ_SOV_TAB_X1",
+    "title": "Sovereign CRM Tablet",
+    "category": "hardware",
+    "price": 1450,
+    "whop_link": "https://whop.com/checkout/sovereign-crm-tablet/",
+    "image_url": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80",
+    "description": "Customized 10-inch rugged tablet pre-loaded with GoHighLevel rejection-handling AI models and client intake voice agents.",
+    "features": [
+      "Dual-Sim 5G failover module",
+      "Noise-cancelling spatial mic array",
+      "Preloaded AM automation scripts",
+      "Military-grade shock armor casing"
+    ]
+  },
+  {
+    "sku": "SW_AM_CORE_ENGINE",
+    "title": "Ashworth Core Parser Engine",
+    "category": "software",
+    "price": 300,
+    "whop_link": "https://whop.com/checkout/ashworth-automation-engine/",
+    "image_url": "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80",
+    "description": "Unlimited enterprise software license for our proprietary document parser. Read Eagle View reports and auto-generate bids in under 10 seconds.",
+    "features": [
+      "Instant PDF coordinate mapping",
+      "Automated email quote dispatch",
+      "Custom Webhook configurations",
+      "Developer portal & REST API keys"
+    ]
+  }
+]

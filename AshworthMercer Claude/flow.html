@@ -1,0 +1,358 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AM Flow Store | The Intelligence Supply Chain</title>
+  <meta name="description" content="Acquire vetted 2026-grade AI gadgets, pre-configured hardware devices, and sovereign software tools. Sourced from Shenzhen. Deployed globally.">
+
+  <meta property="og:title" content="AM Flow Store | Ashworth Mercer Group">
+  <meta property="og:description" content="AI site assistants, sovereign CRM tablets, soil scanners, and automation bundles. No hunting. No confusion. Plug in. Power up. Build.">
+  <meta property="og:type" content="website">
+
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='4' fill='%2307080a'/><text x='50%25' y='50%25' dominant-baseline='central' text-anchor='middle' font-family='Georgia,serif' font-weight='700' font-size='14' fill='%2300b0ff'>AM</text></svg>">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="tech-grid" id="techGrid"></div>
+  <div class="glow-orb orb-gold"></div>
+  <div class="glow-orb orb-emerald"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <div class="container">
+      <a href="index.html" class="logo-area">
+        <div class="logo-symbol">AM</div>
+        <span class="logo-text">ASHWORTH <span>MERCER</span></span>
+      </a>
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html#about">Sovereignty</a></li>
+          <li><a href="index.html#triune">Divisions</a></li>
+          <li><a href="index.html#process">How It Works</a></li>
+          <li><a href="flow.html" class="active">AM Flow Store</a></li>
+          <li><a href="index.html#architect">The Architect</a></li>
+        </ul>
+      </nav>
+      <a href="index.html#portal" class="nav-cta">Access Portal</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Navigation">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Store Hero -->
+  <section class="store-hero">
+    <div class="container">
+      <span class="store-subtitle">AM Flow — Intelligence Supply Chain</span>
+      <h1 class="store-title">The AI Hardware Catalogue</h1>
+      <p class="store-desc">
+        Western AI tools are overpriced and slow. China builds faster, cheaper, smarter — but lacks setup, integration, and trust. AM Flow closes that gap. Every device is sourced, pre-configured, and deployed by Ashworth Mercer engineers.
+      </p>
+      <blockquote style="font-family:var(--font-heading); font-style:italic; font-size:1.1rem; color:var(--accent-cyan); margin-bottom:2rem;">
+        "No more hunting. No more confusion. Plug in. Power up. Build."
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Product Catalog -->
+  <section style="padding-top:0; padding-bottom:4rem;">
+    <div class="container">
+      <!-- Filter Buttons -->
+      <div class="filter-container">
+        <button class="filter-btn active" data-filter="all">All Products</button>
+        <button class="filter-btn" data-filter="hardware">Hardware</button>
+        <button class="filter-btn" data-filter="software">Software</button>
+        <button class="filter-btn" data-filter="bundle">Bundles</button>
+      </div>
+
+      <!-- Product Grid -->
+      <div class="product-grid" id="productGrid"></div>
+    </div>
+  </section>
+
+  <!-- Reseller CTA -->
+  <section style="padding:6rem 0; background:var(--bg-secondary); border-top:1px solid var(--card-border);">
+    <div class="container" style="text-align:center; max-width:700px;">
+      <span class="section-label">White-Label Program</span>
+      <h2 class="section-title">Become an AM Flow Reseller</h2>
+      <p class="section-desc" style="margin-bottom:3rem;">
+        Rebrand and resell AM Flow products in your region with local support. 35% reseller margin. 7-day delivery in West Africa. Enterprise custom builds available from $5,000.
+      </p>
+      <a href="index.html#portal" class="btn btn-primary">
+        Apply for Reseller Access
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+      </a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-about">
+          <a href="index.html" class="logo-area">
+            <div class="logo-symbol">AM</div>
+            <span class="logo-text">ASHWORTH <span>MERCER</span></span>
+          </a>
+          <p class="footer-desc">Autonomous operations. Sovereignty engineering. Systems that outlast the builder.</p>
+          <div class="footer-tagline">"The future is automated. Local. Sovereign."</div>
+        </div>
+        <div class="footer-nav">
+          <h4>Navigation</h4>
+          <ul class="footer-links">
+            <li><a href="index.html#about">Sovereignty</a></li>
+            <li><a href="index.html#triune">Divisions</a></li>
+            <li><a href="index.html#process">How It Works</a></li>
+            <li><a href="index.html#projections">Projections</a></li>
+            <li><a href="flow.html">AM Flow Store</a></li>
+            <li><a href="index.html#architect">The Architect</a></li>
+          </ul>
+        </div>
+        <div class="footer-contact">
+          <h4>Handshake Nodes</h4>
+          <div class="contact-info">
+            <div class="contact-item">
+              <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+              <a href="mailto:israel@ashworthmercer.com">israel@ashworthmercer.com</a>
+            </div>
+            <div class="contact-item">
+              <svg class="contact-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+              <a href="tel:+14245460129">+1 (424) 546-0129</a>
+            </div>
+          </div>
+          <div class="footer-hq">
+            <span>Lagos</span><span class="footer-hq-dot">·</span>
+            <span>London</span><span class="footer-hq-dot">·</span>
+            <span>Shenzhen</span>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Ashworth Mercer Group. All Rights Reserved.</p>
+        <p class="footer-bottom-right">Systems that outlast the builder.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Product Detail Modal -->
+  <div class="modal-overlay" id="productModal">
+    <div class="modal-container">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <img id="modalImage" class="modal-image" src="" alt="">
+      <div class="modal-details">
+        <p class="modal-category" id="modalCategory"></p>
+        <h2 class="modal-title" id="modalTitle"></h2>
+        <p class="modal-desc" id="modalDesc"></p>
+        <ul class="modal-features" id="modalFeatures"></ul>
+        <div class="modal-price" id="modalPrice"></div>
+        <a id="modalBuyBtn" href="#" target="_blank" rel="noopener" class="btn-buy">
+          Acquire via Whop
+          <svg style="display:inline; margin-left:6px;" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="7" y1="17" x2="17" y2="7"></line><polyline points="7 7 17 7 17 17"></polyline></svg>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+  // ── Product Data ────────────────────────────────────────────────
+  const PRODUCTS = [
+    {
+      sku: 'CJ_AI_INSP_2026',
+      title: 'AI Site Inspector Pro',
+      category: 'hardware',
+      price: 1299,
+      whop_link: 'https://whop.com/checkout/ai-site-inspector-pro/',
+      image_url: 'https://images.unsplash.com/photo-1581092921461-eab62e97a780?auto=format&fit=crop&w=600&q=80',
+      description: 'A rugged 5G camera + collar microphone node that transcribes site conversations, logs developer tickets, and updates construction CRM dashboards autonomously.',
+      features: [
+        'Offline voice transcription',
+        'Direct Vapi.ai API integration',
+        'IP67 Dust & Water resistance',
+        '12-hour active battery pack'
+      ]
+    },
+    {
+      sku: 'CJ_SOIL_BOT_99',
+      title: 'Mercer Agrobot Soil Scanner',
+      category: 'hardware',
+      price: 850,
+      whop_link: 'https://whop.com/checkout/mercer-soil-scanner/',
+      image_url: 'https://images.unsplash.com/photo-1625246333195-78d9c38ad449?auto=format&fit=crop&w=600&q=80',
+      description: 'Multi-depth IoT soil sensor probe with local Swahili/Yoruba text-to-speech audio feedback and predictive weather irrigation scheduling.',
+      features: [
+        'Continuous solar charging',
+        'Direct drip valve pairing',
+        'Dialect audio output',
+        'Full NPK chemical sensor matrix'
+      ]
+    },
+    {
+      sku: 'CJ_SOV_TAB_X1',
+      title: 'Sovereign CRM Tablet',
+      category: 'hardware',
+      price: 1450,
+      whop_link: 'https://whop.com/checkout/sovereign-crm-tablet/',
+      image_url: 'https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80',
+      description: 'Customized 10-inch rugged tablet pre-loaded with GoHighLevel rejection-handling AI models and client intake voice agents.',
+      features: [
+        'Dual-Sim 5G failover module',
+        'Noise-cancelling spatial mic array',
+        'Preloaded AM automation scripts',
+        'Military-grade shock armor casing'
+      ]
+    },
+    {
+      sku: 'SW_AM_CORE_ENGINE',
+      title: 'Ashworth Core Parser Engine',
+      category: 'software',
+      price: 300,
+      whop_link: 'https://whop.com/checkout/ashworth-automation-engine/',
+      image_url: 'https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=600&q=80',
+      description: 'Unlimited enterprise software license for our proprietary document parser. Read Eagle View reports and auto-generate bids in under 10 seconds.',
+      features: [
+        'Instant PDF coordinate mapping',
+        'Automated email quote dispatch',
+        'Custom Webhook configurations',
+        'Developer portal & REST API keys'
+      ]
+    },
+    {
+      sku: 'BDL_ROOFING_BOSS',
+      title: 'Automate Your Roofing Biz Bundle',
+      category: 'bundle',
+      price: 2499,
+      whop_link: 'https://whop.com/checkout/roofing-boss-bundle/',
+      image_url: 'https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=600&q=80',
+      description: 'Complete AI automation stack for roofing contractors: AI Site Inspector Pro + Core Parser Engine + 90-day GHL CRM setup. Transform your admin into autonomy.',
+      features: [
+        'AI Site Inspector Pro (hardware)',
+        'Ashworth Core Parser Engine (license)',
+        '90-day GoHighLevel CRM buildout',
+        'Onboarding call with Israel Dare'
+      ]
+    },
+    {
+      sku: 'BDL_SCALE_ENG',
+      title: 'Scale Your Engineering Firm Bundle',
+      category: 'bundle',
+      price: 3200,
+      whop_link: 'https://whop.com/checkout/scale-engineering-bundle/',
+      image_url: 'https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=600&q=80',
+      description: 'Sovereign CRM Tablet + Core Parser Engine + AI voice agent deployment. Everything a growing engineering firm needs to reduce admin overhead by 40%.',
+      features: [
+        'Sovereign CRM Tablet (pre-configured)',
+        'Ashworth Core Parser Engine (license)',
+        'Custom AI voice intake agent (Vapi)',
+        'Priority 48-hr support channel'
+      ]
+    }
+  ];
+
+  // ── Render Products ─────────────────────────────────────────────
+  function renderProducts(filter) {
+    const grid = document.getElementById('productGrid');
+    const list = filter === 'all' ? PRODUCTS : PRODUCTS.filter(p => p.category === filter);
+
+    grid.innerHTML = list.map(p => `
+      <div class="product-card reveal-item" data-sku="${p.sku}">
+        <img class="product-image" src="${p.image_url}" alt="${p.title}" loading="lazy">
+        <div class="product-info">
+          <span class="product-category">${p.category}</span>
+          <h3 class="product-title">${p.title}</h3>
+          <p class="product-description">${p.description}</p>
+          <div class="product-footer">
+            <div class="product-price">$${p.price.toLocaleString()}<span> USD</span></div>
+            <button class="btn-buy" onclick="openModal('${p.sku}')">View Details</button>
+          </div>
+        </div>
+      </div>
+    `).join('');
+
+    // Trigger reveal for newly rendered cards
+    setTimeout(() => {
+      grid.querySelectorAll('.reveal-item').forEach((el, i) => {
+        setTimeout(() => el.classList.add('visible'), i * 80);
+      });
+    }, 50);
+  }
+
+  // ── Filter Buttons ──────────────────────────────────────────────
+  document.querySelectorAll('.filter-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      renderProducts(btn.getAttribute('data-filter'));
+    });
+  });
+
+  // ── Modal ───────────────────────────────────────────────────────
+  const modal = document.getElementById('productModal');
+
+  window.openModal = function(sku) {
+    const p = PRODUCTS.find(x => x.sku === sku);
+    if (!p) return;
+
+    document.getElementById('modalImage').src       = p.image_url;
+    document.getElementById('modalImage').alt       = p.title;
+    document.getElementById('modalCategory').textContent = p.category.toUpperCase();
+    document.getElementById('modalTitle').textContent    = p.title;
+    document.getElementById('modalDesc').textContent     = p.description;
+    document.getElementById('modalPrice').innerHTML      = `$${p.price.toLocaleString()} <span>USD</span>`;
+    document.getElementById('modalBuyBtn').href          = p.whop_link;
+
+    const featureList = document.getElementById('modalFeatures');
+    featureList.innerHTML = p.features.map(f => `<li>${f}</li>`).join('');
+
+    modal.classList.add('active');
+    document.body.style.overflow = 'hidden';
+  };
+
+  document.getElementById('modalClose').addEventListener('click', closeModal);
+  modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') closeModal(); });
+
+  function closeModal() {
+    modal.classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  // ── Navbar scroll ───────────────────────────────────────────────
+  const navbar     = document.getElementById('navbar');
+  const menuToggle = document.getElementById('menuToggle');
+  const scrollProg = document.getElementById('scrollProgress');
+  const techGrid   = document.getElementById('techGrid');
+
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('navbar-scrolled', window.scrollY > 50);
+    const total = document.body.scrollHeight - window.innerHeight;
+    if (scrollProg && total > 0) scrollProg.style.width = (window.scrollY / total * 100) + '%';
+  }, { passive: true });
+
+  menuToggle.addEventListener('click', () => {
+    navbar.classList.toggle('mobile-active');
+    menuToggle.classList.toggle('open');
+  });
+
+  document.querySelectorAll('.nav-links a').forEach(link => {
+    link.addEventListener('click', () => {
+      navbar.classList.remove('mobile-active');
+      menuToggle.classList.remove('open');
+    });
+  });
+
+  if (techGrid) {
+    document.addEventListener('mousemove', e => {
+      techGrid.style.backgroundPosition = `${e.clientX / window.innerWidth * 12}px ${e.clientY / window.innerHeight * 12}px`;
+    }, { passive: true });
+  }
+
+  // ── Init ────────────────────────────────────────────────────────
+  renderProducts('all');
+  </script>
+
+</body>
+</html>
