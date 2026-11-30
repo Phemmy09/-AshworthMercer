@@ -508,6 +508,7 @@ section { padding: 8rem 0; position: relative; }
 /* ── THE ARCHITECT ───────────────────────────────────────────────── */
 .architect { background: linear-gradient(180deg, transparent 0%, var(--bg-secondary) 100%); border-top: 1px solid var(--card-border); }
 .architect-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 5rem; align-items: center; }
+.architect-grid + .architect-grid { margin-top: 6rem; padding-top: 6rem; border-top: 1px solid var(--card-border); }
 .architect-portrait { display: flex; justify-content: center; }
 
 .portrait-frame {

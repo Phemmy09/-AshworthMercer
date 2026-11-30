@@ -928,6 +928,12 @@ section {
   align-items: center;
 }
 
+.architect-grid + .architect-grid {
+  margin-top: 6rem;
+  padding-top: 6rem;
+  border-top: 1px solid var(--card-border);
+}
+
 .architect-portrait {
   position: relative;
   display: flex;
