@@ -9,7 +9,7 @@
     "description": "A rugged 5G camera + collar microphone node that transcribes site conversations, logs developer tickets, and updates construction CRM dashboards autonomously.",
     "features": [
       "Offline voice transcription",
-      "Direct Vapi.ai API integration",
+      "Direct Amazon Connect & Azure AI integration",
       "IP67 Dust & Water resistance",
       "12-hour active battery pack"
     ]
@@ -36,7 +36,7 @@
     "price": 1450,
     "whop_link": "https://whop.com/checkout/sovereign-crm-tablet/",
     "image_url": "https://images.unsplash.com/photo-1542751371-adc38448a05e?auto=format&fit=crop&w=600&q=80",
-    "description": "Customized 10-inch rugged tablet pre-loaded with GoHighLevel rejection-handling AI models and client intake voice agents.",
+    "description": "Customized 10-inch rugged tablet pre-loaded with Salesforce & ServiceNow enterprise AI models and client intake voice agents.",
     "features": [
       "Dual-Sim 5G failover module",
       "Noise-cancelling spatial mic array",
